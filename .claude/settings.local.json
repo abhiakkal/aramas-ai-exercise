@@ -1,7 +1,15 @@
 {
   "permissions": {
     "allow": [
-      "Bash(pip install *)"
+      "Bash(pip install *)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(curl *)",
+      "Bash(git *)",
+      "Bash(python3 *)",
+      "Bash(chmod +x /c/Users/abhia/aramas/_askpass.sh)",
+      "Bash(GIT_ASKPASS=/c/Users/abhia/aramas/_askpass.sh git -c credential.helper=\"\" push origin main --force)"
     ]
   }
 }
