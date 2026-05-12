@@ -1,0 +1,46 @@
+[
+  {
+    "matrix_size": "1024x1024",
+    "rows": 1024,
+    "cols": 1024,
+    "instructions": 767578394472,
+    "cycles": 275920461648,
+    "cache-misses": 3945754267,
+    "cache-references": 23930105513,
+    "context-switches": 0,
+    "elapsed_seconds": 60.393391159
+  },
+  {
+    "matrix_size": "1024x1016",
+    "rows": 1024,
+    "cols": 1016,
+    "instructions": 744478367959,
+    "cycles": 278755621783,
+    "cache-misses": 3561483941,
+    "cache-references": 23225119406,
+    "context-switches": 0,
+    "elapsed_seconds": 60.287896884
+  },
+  {
+    "matrix_size": "1024x1008",
+    "rows": 1024,
+    "cols": 1008,
+    "instructions": 759830729470,
+    "cycles": 279225828214,
+    "cache-misses": 3269249321,
+    "cache-references": 23724546071,
+    "context-switches": 0,
+    "elapsed_seconds": 60.33428234
+  },
+  {
+    "matrix_size": "768x768",
+    "rows": 768,
+    "cols": 768,
+    "instructions": 1052483775416,
+    "cycles": 273469560927,
+    "cache-misses": 197697977,
+    "cache-references": 32912636426,
+    "context-switches": 0,
+    "elapsed_seconds": 60.178544602
+  }
+]
